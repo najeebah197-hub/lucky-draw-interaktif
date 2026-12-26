@@ -2,9 +2,9 @@
 
 # Lucky Draw Interaktif
 
-Pemilih nama rawak untuk kelas dengan 17 permainan 3D. Web app penuh berada dalam satu fail `index.html`; fail lain hanyalah ikon dan gambar pratonton. Tiada database: senarai nama kekal dalam pelayar pengguna.
+Pemilih nama rawak dengan 23 permainan 3D untuk sebarang majlis, kelas atau acara. Web app penuh berada dalam satu fail `index.html`; fail lain hanyalah ikon dan gambar pratonton. Tiada database: senarai nama kekal dalam pelayar pengguna.
 
-- **Permainan:** Lumba Itik, Larian Muslim & Muslimah, Perahu Kayuh, Perahu Kayak, Lumba Kart, Lumba Roket, Lumba Kapal Terbang, Memancing Ikan, Dart, Mesin Sepit, Roda Impian, Mesin Gacha, Mesin Slot Nama, Kad Rawak Selak, Peti Harta Karun, Baling Belon, Siapa Terakhir
+- **Permainan:** Lumba Itik, Larian Muslim & Muslimah, Hiking di Hutan, Hiking Gunung Everest, Lumba Sport Car, Lampu Suluh Misteri, Cabaran Ambuyat, Anyam Ketupat, Perahu Kayuh, Perahu Kayak, Lumba Kart, Lumba Roket, Lumba Kapal Terbang, Memancing Ikan, Dart, Mesin Sepit, Roda Impian, أَنْت وَحَظُّكَ, Mesin Slot Nama, Kad Rawak Selak, Peti Harta Karun, Baling Belon, Siapa Terakhir
 - **Gaya paparan:** Sinematik, POV, Miniatur, Pusing 3D
 - **Bahasa:** Bahasa Melayu, English, العربية
 - **Senarai nama:** tiada had bilangan; tampal, atau muat naik PDF, Word (.docx), Excel atau CSV
