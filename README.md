@@ -4,8 +4,8 @@ Pemilih nama rawak untuk kelas dengan 14 permainan 3D, dalam satu fail `index.ht
 
 - **Permainan:** Lumba Itik, Larian Muslim & Muslimah, Perahu Kayuh, Perahu Kayak, Lumba Kart, Lumba Roket, Mesin Sepit, Roda Impian, Mesin Gacha, Mesin Slot Nama, Kad Rawak Selak, Peti Harta Karun, Baling Belon, Siapa Terakhir
 - **Gaya paparan:** Sinematik, POV, Miniatur, Pusing 3D
-- **Bahasa:** Bahasa Melayu, English, 中文
-- **Senarai nama:** tampal, atau muat naik PDF, Word (.docx), Excel atau CSV
+- **Bahasa:** Bahasa Melayu, English, العربية
+- **Senarai nama:** tiada had bilangan; tampal, atau muat naik PDF, Word (.docx), Excel atau CSV
 
 ## Cara guna
 
