@@ -13,6 +13,7 @@ Pemilih nama rawak dengan 45 permainan 3D untuk sebarang majlis, kelas atau acar
 - **Masuk melalui link / QR:** peserta imbas QR, tulis nama dan pilih Lelaki/Perempuan; nama terus masuk ke senarai
 - **Undi Pemenang:** peserta mengundi dari telefon; kedudukan dirahsiakan sehingga butang tamat ditekan, kemudian undi terbanyak menang (seri dipilih rawak). Satu undi setiap peranti
 - **Pelawat:** butang Pelawat memaparkan bilangan pelawat mengikut negara, dengan bendera dan bar, dalam dua jadual
+- **Permainan popular:** carta permainan paling ramai dimainkan, dengan bar bagi setiap permainan
 
 ## Cara guna
 
@@ -24,7 +25,7 @@ Nama dan undi dihantar melalui pelayan perantara MQTT awam (Eclipse, EMQX, HiveM
 
 ## Bagaimana kiraan pelawat berfungsi tanpa pangkalan data
 
-Kiraan disimpan oleh perkhidmatan kaunter awam percuma Abacus (`abacus.jasoncameron.dev`). Negara ditentukan daripada alamat IP melalui GeoJS (`get.geojs.io`), dengan `api.country.is` sebagai simpanan. Hanya kod negara dan jumlah dihantar ke kaunter; tiada nama peserta. Setiap peranti dikira sekali sehari. Kiraan bagi sesebuah negara luput jika tiada pelawat dari negara itu selama kira-kira 5 bulan. Angka ini anggaran, bukan statistik rasmi.
+Kiraan disimpan oleh perkhidmatan kaunter awam percuma Abacus (`abacus.jasoncameron.dev`). Negara ditentukan daripada alamat IP melalui GeoJS (`get.geojs.io`), dengan `api.country.is` sebagai simpanan. Hanya kod negara, jenis permainan dan jumlah dihantar ke kaunter; tiada nama peserta. Setiap peranti dikira sekali sehari. Kiraan bagi sesebuah negara luput jika tiada pelawat dari negara itu selama kira-kira 5 bulan. Angka ini anggaran, bukan statistik rasmi.
 
 ## Terbitkan di GitHub Pages
 
