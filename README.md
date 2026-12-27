@@ -19,7 +19,7 @@ Buka `index.html` dalam pelayar. Sambungan internet diperlukan untuk memuatkan T
 
 ## Bagaimana link / QR berfungsi tanpa pangkalan data
 
-Nama dan undi dihantar melalui pelayan perantara MQTT awam (Eclipse, EMQX, HiveMQ) yang hanya menyampaikan mesej. Setiap mesej disulitkan (AES-GCM); kuncinya hanya ada dalam link/QR. Halaman utama perlu kekal terbuka semasa peserta masuk atau mengundi. Sesiapa yang memegang link boleh masuk, jadi tekan **Link baharu** untuk majlis seterusnya.
+Nama dan undi dihantar melalui pelayan perantara MQTT awam (Eclipse, EMQX, HiveMQ, Mosquitto) yang hanya menyampaikan mesej. Setiap mesej disulitkan (AES-GCM); kuncinya hanya ada dalam link/QR. Halaman utama perlu kekal terbuka semasa peserta masuk atau mengundi. Sesiapa yang memegang link boleh masuk, jadi tekan **Link baharu** untuk majlis seterusnya.
 
 ## Terbitkan di GitHub Pages
 
