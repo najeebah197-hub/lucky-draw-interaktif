@@ -2,16 +2,16 @@
 
 # Lucky Draw Interaktif
 
-Pemilih nama rawak dengan 35 permainan 3D untuk sebarang majlis, kelas atau acara. Web app penuh berada dalam satu fail `index.html`; fail lain hanyalah ikon dan gambar pratonton. Tiada database: senarai nama kekal dalam pelayar pengguna.
+Pemilih nama rawak dengan 37 permainan 3D untuk sebarang majlis, kelas atau acara. Web app penuh berada dalam satu fail `index.html`; fail lain hanyalah ikon dan gambar pratonton. Tiada database: senarai nama kekal dalam pelayar pengguna.
 
-- **Permainan:** Gores & Menang, Pilih Blind Box, Bola Bingo, Cabut Kertas di Kedai Runcit, Kejar Ayam, Bunga Api di Jambatan Temburong, Undi Pemenang, Lumba Itik, Larian Muslim & Muslimah, Hiking, Hiking Gunung Everest, Lumba Sport Car, Lumba Perahu Kampong Ayer, Lumba Unta di Mesir, Lumba Kuda Di Polo Club Jerudong, Lampu Suluh Misteri, Cabaran Ambuyat, Anyam Ketupat di Taman Haji Sir Muda, Melipat Sejadah di dalam Masjid SOAS, Menyapu di Jame' Asr Hassanil Bolkiah, Lumba Perahu di Sungai Tutong, Perahu Kayak, Lumba Kart di Jerudong Park, Playground, Lumba Roket, Lumba Kapal Terbang, Memancing Ikan, Dart, Mesin Sepit, Roda Impian, أَنْت وَحَظُّك, Mesin Slot Nama, Kad Rawak Selak, Cari Harta Karun, Baling Belon, Siapa Terakhir
+- **Permainan:** Gores & Menang, Pilih Blind Box, Bola Bingo, Cabut Kertas di Kedai Runcit, Kejar Ayam, Bunga Api di Jambatan Temburong, Undi Pemenang, Lompat Guni di Pusing Keliling Teko Kuala Belait, Tarik Pelepah di Bangar Town Foyer, Lumba Itik, Larian Muslim & Muslimah, Hiking, Hiking Gunung Everest, Lumba Sport Car, Lumba Perahu Kampong Ayer, Lumba Unta di Mesir, Lumba Kuda Di Polo Club Jerudong, Lampu Suluh Misteri, Cabaran Ambuyat, Anyam Ketupat di Taman Haji Sir Muda, Melipat Sejadah di dalam Masjid SOAS, Menyapu di Jame' Asr Hassanil Bolkiah, Lumba Perahu di Sungai Tutong, Perahu Kayak, Lumba Kart di Jerudong Park, Playground, Lumba Roket, Lumba Kapal Terbang, Memancing Ikan, Dart, Mesin Sepit, Roda Impian, أَنْت وَحَظُّك, Mesin Slot Nama, Kad Rawak Selak, Cari Harta Karun, Baling Belon, Siapa Terakhir
 - **Masa lumba:** 10, 20, 30, 45 saat, 1, 2 atau 3 minit untuk semua permainan lumba
 - **Gaya paparan:** Sinematik, POV, Miniatur, Pusing 3D
 - **Bahasa:** Bahasa Melayu, English, العربية
 - **Senarai nama:** tiada had bilangan; tampal, atau muat naik PDF, Word (.docx), Excel atau CSV
 - **Lelaki / Perempuan:** dua kotak nama berasingan; watak perempuan bertudung, watak lelaki bersongkok atau berkopiah
 - **Masuk melalui link / QR:** peserta imbas QR, tulis nama dan pilih Lelaki/Perempuan; nama terus masuk ke senarai
-- **Undi Pemenang:** peserta mengundi dari telefon; undi terbanyak menang (seri dipilih rawak). Satu undi setiap peranti
+- **Undi Pemenang:** peserta mengundi dari telefon; kedudukan dirahsiakan sehingga butang tamat ditekan, kemudian undi terbanyak menang (seri dipilih rawak). Satu undi setiap peranti
 
 ## Cara guna
 
