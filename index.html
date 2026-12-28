@@ -1936,14 +1936,14 @@ async function draw(){if(busy)return;semua(false);clearTimeout(kt);tk_++;hp=0;gu
  try{if(ok3)await cur.start(w);else for(let i=0;i<30;i++){hud(short(N[i==29?w:pick(N.length)]));A.tick();await new Promise(r=>setTimeout(r,40+i*i*.5))}}catch(e){console.error(e)}
  S.hist.unshift({n:winner,g:winG,m:S.mode,out:false});keepS();hist();show()}
 /* sebut nama: suara dipilih ikut tulisan nama, kerana suara Arab tidak membaca huruf rumi */
-const sayOn=()=>S.lang=='ar'?S.sayA!==false:S.say;let UT=[];
+/* patung memang menyebut nama; hanya senyap jika kelantangan 0 atau suara Arab ditutup */const sayP=()=>S.vol>0&&!(S.lang=='ar'&&S.sayA===false);const sayOn=()=>S.lang=='ar'?S.sayA!==false:S.say;let UT=[];
 function sebut(n,lg){const sy=window.speechSynthesis;if(!sy)return;const vs=sy.getVoices(),ar=/[\u0600-\u06ff]/.test(n),find=(...l)=>{for(const k of l){const v=vs.find(v=>v.lang.toLowerCase().replace('_','-').startsWith(k));if(v)return v}return null},say=(s,l,v)=>{const u=new SpeechSynthesisUtterance(s);u.lang=v?v.lang:l;if(v)u.voice=v;u.rate=.85;u.volume=cl(S.vol/100+.2);UT.push(u);sy.speak(u)};sy.cancel();UT=[];
  const va=find('ar'),vr=lg=='en'?find('en','ms','id'):find('ms','id','en');if(lg=='ar'){if(va||!vs.length)say('مبروك! الفائز هو',"ar-SA",va)}if(ar)say(n,'ar-SA',va);else say(n,lg=='en'?'en-GB':'ms-MY',vr)}
 window.speechSynthesis?.getVoices();
-function sebutK(l){const sy=window.speechSynthesis;if(!sy||!sayOn())return;const vs=sy.getVoices(),cr=(...k)=>{for(const a of k){const v=vs.find(v=>v.lang.toLowerCase().startsWith(a));if(v)return v}return null},say=(s,g,v)=>{const u=new SpeechSynthesisUtterance(s);u.lang=v?v.lang:g;if(v)u.voice=v;u.rate=1.08;u.pitch=1.35;u.volume=cl(S.vol/100+.2);UT.push(u);sy.speak(u)},va=cr('ar'),L=S.lang,vr=L=='en'?cr('en','ms','id'):cr('ms','id','en');sy.cancel();UT=[];
+function sebutK(l){const sy=window.speechSynthesis;if(!sy||!sayP())return;const vs=sy.getVoices(),cr=(...k)=>{for(const a of k){const v=vs.find(v=>v.lang.toLowerCase().startsWith(a));if(v)return v}return null},say=(s,g,v)=>{const u=new SpeechSynthesisUtterance(s);u.lang=v?v.lang:g;if(v)u.voice=v;u.rate=1.08;u.pitch=1.35;u.volume=cl(S.vol/100+.2);UT.push(u);sy.speak(u)},va=cr('ar'),L=S.lang,vr=L=='en'?cr('en','ms','id'):cr('ms','id','en');sy.cancel();UT=[];
  for(const n of l)/[\u0600-\u06ff]/.test(n)?say(n,'ar-SA',va):say(n,L=='en'?'en-GB':'ms-MY',vr);if(L=='ar'){if(va||!vs.length)say('خارج!','ar-SA',va)}else say(L=='en'?'out!':'keluar!',L=='en'?'en-GB':'ms-MY',vr)}
 /* iPhone/iPad: suara mesti dibuka semasa butang ditekan */
-$('go').addEventListener('click',()=>{if(sayOn()&&window.speechSynthesis){const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}});
+$('go').addEventListener('click',()=>{if((sayOn()||S.mode=='patung'&&sayP())&&window.speechSynthesis){const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}});
 function show(h){VIS.play(S.mode);$('res').firstElementChild.textContent=h||t('picked');LIVE.last=winner;LIVE.say();const w=$('who');w.textContent=winner;$('resv').hidden=false;let f=Math.min(innerWidth*.115,150,innerHeight*.23);do w.style.fontSize=f+'px';while((w.scrollHeight>innerHeight*.42||w.scrollWidth>w.clientWidth+1)&&(f-=5)>28);A.win();burst();$('kick').focus();
  if(sayOn())setTimeout(sebut,1300,winner,S.lang)}
 function shut(){$('resv').hidden=true;busy=false;document.body.classList.remove('run','voting');lock(false);hud();A.stop();LIVE.flush();build()}
